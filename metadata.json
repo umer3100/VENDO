@@ -1,0 +1,6 @@
+{
+  "name": "Vendo",
+  "description": "Contractor & Tender Bidding Marketplace with GPS Radar, Milestone Escrow, 10% Commission, Real-Time Messaging, Invoicing and Project Control Panel",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
